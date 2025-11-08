@@ -1,0 +1,2 @@
+dotnet run --> ejecutar programa
+dotnet new wpf -n Prueba_01 --> crear uno con interfaz de usuario
